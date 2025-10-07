@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Semana06_Tienda">
+        <activity
+            android:name=".menu_cliente"
+            android:exported="false"
+            android:label="@string/title_activity_menu_cliente"
+            android:theme="@style/Theme.Semana06_Tienda.NoActionBar" />
+        <activity
+            android:name=".Clientes.ClienteLista"
+            android:exported="false" />
+        <activity
+            android:name=".Clientes.ClienteEditar"
+            android:exported="false" />
+        <activity
+            android:name=".Clientes.ClienteCrear"
+            android:exported="false" />
+        <activity
+            android:name=".menu_proveedor"
+            android:exported="false"
+            android:label="@string/title_activity_menu_proveedor"
+            android:theme="@style/Theme.Semana06_Tienda.NoActionBar" />
+        <activity
+            android:name=".Proveedores.Proveedor"
+            android:exported="false" />
+        <activity
+            android:name=".Proveedores.ProveedorAdapter"
+            android:exported="false" />
+        <activity
+            android:name=".Proveedores.ProveedorEditar"
+            android:exported="false" />
+        <activity
+            android:name=".Proveedores.ProveedorLista"
+            android:exported="false" />
+        <activity
+            android:name=".Proveedores.ProveedorCrear"
+            android:exported="false" />
+        <activity
+            android:name=".Marcas.MarcaEliminar"
+            android:exported="false"
+            android:theme="@style/Theme.Semana06_Tienda" />
+        <activity
+            android:name=".Marcas.Marca_Lista"
+            android:exported="false" />
+        <activity
+            android:name=".menu_Marca"
+            android:exported="false"
+            android:label="@string/title_activity_menu_marca"
+            android:theme="@style/Theme.Semana06_Tienda.NoActionBar" />
+        <activity
+            android:name=".menu"
+            android:exported="false"
+            android:label="@string/title_activity_menu"
+            android:theme="@style/Theme.Semana06_Tienda.NoActionBar" />
+
+        <activity
+            android:name=".Marcas.MarcaEditar"
+            android:exported="false" />
+        <activity
+            android:name=".Marcas.MarcaCrear"
+            android:exported="false" />
+        <activity
+            android:name=".Categorias.CategoriaLista"
+            android:exported="false" />
+        <activity
+            android:name=".Categorias.CategoriaEditar"
+            android:exported="false" />
+        <activity
+            android:name=".Categorias.CategoriaCrear"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
