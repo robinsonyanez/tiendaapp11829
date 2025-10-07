@@ -14,6 +14,7 @@ import androidx.core.view.WindowInsetsCompat;
 import com.example.semana06_tienda.Categorias.CategoriaLista;
 import com.example.semana06_tienda.Clientes.ClienteLista;
 import com.example.semana06_tienda.Marcas.Marca_Lista;
+import com.example.semana06_tienda.Productos.ProductoListar;
 import com.example.semana06_tienda.Proveedores.ProveedorLista;
 
 public class MainActivity extends AppCompatActivity implements View.OnClickListener {
@@ -49,6 +50,9 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
                 startActivity(next);
             } else if (view == btnMarca) {
                 Intent next = new Intent(MainActivity.this, Marca_Lista.class);
+                startActivity(next);
+            } else if (view == btnProductos) {
+                Intent next = new Intent(MainActivity.this, ProductoListar.class);
                 startActivity(next);
             }else if (view == btnProveedores) {
                 Intent next = new Intent(MainActivity.this, ProveedorLista.class);

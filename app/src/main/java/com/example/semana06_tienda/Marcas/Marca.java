@@ -37,4 +37,10 @@ public class Marca {
 
     public Marca() {
     }
+    @Override
+    public String toString() {
+        return Nom; // o el campo que quieras mostrar en el Spinner
+    }
+
+
 }

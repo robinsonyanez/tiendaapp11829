@@ -12,6 +12,12 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Semana06_Tienda">
         <activity
+            android:name=".Productos.ProductoRegistrar"
+            android:exported="false" />
+        <activity
+            android:name=".Productos.ProductoListar"
+            android:exported="false" />
+        <activity
             android:name=".menu_cliente"
             android:exported="false"
             android:label="@string/title_activity_menu_cliente"
@@ -62,7 +68,6 @@
             android:exported="false"
             android:label="@string/title_activity_menu"
             android:theme="@style/Theme.Semana06_Tienda.NoActionBar" />
-
         <activity
             android:name=".Marcas.MarcaEditar"
             android:exported="false" />
